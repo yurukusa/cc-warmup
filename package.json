@@ -1,7 +1,7 @@
 {
-  "name": "cc-warmup",
-  "version": "1.0.0",
-  "description": "Does Claude Code warm up or fade? Tool execution rate progression within sessions — early, mid, and late phase analysis.",
+  "name": "@yurukusa/cc-warmup",
+  "version": "1.0.1",
+  "description": "Does Claude Code warm up or fade? Tool execution rate progression within sessions \u2014 early, mid, and late phase analysis.",
   "type": "module",
   "bin": {
     "cc-warmup": "./cli.mjs"
